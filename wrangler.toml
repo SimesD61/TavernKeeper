@@ -1,0 +1,14 @@
+name = "pizza-tavern-ai"
+compatibility_date = "2024-04-01"
+main = "src/index.ts"
+
+# Cron trigger for daily menu updates (3 AM UK time)
+[triggers]
+crons = ["0 3 * * *"]
+
+[ai]
+binding = "AI"
+
+[[r2_buckets]]
+binding = "MENU_CACHE"
+bucket_name = "pizza-tavern"
